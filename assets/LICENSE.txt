@@ -1,0 +1,5 @@
+© ThreadCore. Alle Rechte vorbehalten.
+
+Diese Lizenz gilt für alle Dateien unter assets/ einschließlich der Sprite-Listen.
+Für eine Nutzung außerhalb des Spiels ist eine gesonderte Erlaubnis nötig.
+Die Apache License 2.0 des übrigen Repositorys gilt nicht für diese Dateien.

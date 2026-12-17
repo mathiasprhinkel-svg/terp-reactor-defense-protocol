@@ -1,0 +1,3 @@
+*.uds7 binary
+*.js -text
+*.html -text
